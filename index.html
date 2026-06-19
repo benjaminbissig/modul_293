@@ -7,6 +7,7 @@
         <meta name="description" content="Digitales Portfolio von mir für das Modul 293.">
         <meta name="author" content="Benjamin">
         <title>Benjamin - Startseite</title>
+        <link rel="stylesheet" href="style.css"> 
     </head>
 
     <body> <!--Beginn des sichtbaren Seitenbereichs-->
@@ -17,6 +18,7 @@
                 <ul> <!--Ungeordnete Liste für die Navigationspunkte-->
                     <li><a href="index.html"><strong>Startseite</strong></a></li>
                     <li><a href="hobbys.html">Meine Hobbys</a></li> <!--Listeneintrag mit Link zur Hobbys-Seite-->
+                    <li><a href="medien.html">Medien & Links</a></li>
                 </ul>
             </nav>
         </header>
@@ -51,79 +53,53 @@
             </section>
 
             <section>
-                <h3>Kontaktformular</h3>
+                <h3>Kontakt</h3>
                 <form action="https://gibm.becknet.ch/formular/formular.php" method="post">
                     <fieldset>
-                        <legend>Kontakt aufnehmen</legend>
- 
-                        <!-- Textfeld: Name -->
-                        <p>
-                            <label for="name">Name:</label><br>
-                            <input
-                                type="text"
-                                id="name"
-                                name="name"
-                                placeholder="Max Mustermann"
-                                minlength="2"
-                                maxlength="50"
-                                required
-                                autofocus
-                                size="30">
-                        </p>
- 
-                        <!-- E-Mail -->
-                        <p>
-                            <label for="email">E-Mail:</label><br>
-                            <input
-                                type="email"
-                                id="email"
-                                name="email"
-                                placeholder="beispiel@mail.com"
-                                required
-                                size="30">
-                        </p>
- 
-                        <!-- Dropdown: Betreff -->
-                        <p>
-                            <label for="betreff">Betreff:</label><br>
-                            <select id="betreff" name="betreff" required>
-                                <option value="">-- Bitte wählen --</option>
-                                <option value="allgemein">Allgemeine Anfrage</option>
-                                <option value="modul">Frage zu Modul 293</option>
-                                <option value="feedback">Feedback</option>
-                            </select>
-                        </p>
- 
-                        <!-- Textarea: Nachricht -->
-                        <p>
-                            <label for="nachricht">Nachricht:</label><br>
-                            <textarea
-                                id="nachricht"
-                                name="nachricht"
-                                placeholder="Deine Nachricht hier..."
-                                minlength="10"
-                                maxlength="500"
-                                required
-                                rows="5"
-                                cols="40"></textarea>
-                        </p>
- 
-                        <!-- Readonly-Feld mit vorausgefülltem Wert -->
-                        <p>
-                            <label for="modul">Modul (vorausgefüllt):</label><br>
-                            <input
-                                type="text"
-                                id="modul"
-                                name="modul"
-                                value="Modul 293"
-                                readonly
-                                size="20">
-                        </p>
- 
-                        <p>
-                            <button type="submit">Absenden</button>
-                            <button type="reset">Zurücksetzen</button>
-                        </p>
+                        <legend>Eingaben</legend>
+
+                        <!-- Text & Email (mit autofocus) -->
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" placeholder="Name" minlength="2" maxlength="30" required autofocus>
+
+                        <label for="email">E-Mail:</label>
+                        <input type="email" id="email" name="email" placeholder="mail@bsp.ch" required>
+
+                        <!-- Zahl & Datum (mit min & max) -->
+                        <label for="alter">Alter:</label>
+                        <input type="number" id="alter" name="alter" min="16" max="99">
+
+                        <label for="datum">Datum:</label>
+                        <input type="date" id="datum" name="datum">
+
+                        <!-- Dropdown (Auswahl) -->
+                        <label for="typ">Typ:</label>
+                        <select id="typ" name="typ">
+                            <option value="anfrage">Anfrage</option>
+                            <option value="feedback">Feedback</option>
+                        </select>
+
+                        <!-- Einfachauswahl (Radiobutton) -->
+                        <div>
+                            <span>Anrede:</span>
+                            <input type="radio" id="r1" name="anrede" value="m"><label for="r1">M</label>
+                            <input type="radio" id="r2" name="anrede" value="f"><label for="r2">F</label>
+                        </div>
+
+                        <!-- Langer Text (Textarea) -->
+                        <label for="msg">Text:</label>
+                        <textarea id="msg" name="msg" placeholder="Nachricht..." maxlength="200"></textarea>
+
+                        <!-- Attribute: value, readonly & disabled -->
+                        <label for="mod">Modul:</label>
+                        <input type="text" id="mod" name="modul" value="M293" readonly>
+
+                        <label for="status">Status:</label>
+                        <input type="text" id="status" name="status" value="Inaktiv" disabled>
+
+                        <!-- Buttons -->
+                        <button type="submit">Senden</button>
+                        <button type="reset">Reset</button>
                     </fieldset>
                 </form>
             </section>

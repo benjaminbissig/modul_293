@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head> 
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Digitales Portfolio von mir für das Modul 293.">
+        <meta name="author" content="Benjamin">
+        <title>Benjamin - Startseite</title>
+        <link rel="stylesheet" href="style.css"> 
+    </head>
+
+    <body>
+
+        <header>
+            <h1>Benjamins Digitales Portfolio</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Startseite</a></li>
+                    <li><a href="hobbys.html">Meine Hobbys</a></li>
+                    <li><a href="medien.html"><strong>Medien & Links</strong></a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <hr>
+
+        <main>
+            <section>
+                <h2>Medien & Integrationen</h2>
+                <p>Auf dieser Seite werden verschiedene Medienformate und Einbettungen demonstriert, die den Anforderungen der Lernziele entsprechen.</p>
+                
+                <article>
+                    <h3>1. Lokale vs. Externe Medien</h3>
+                    
+                    <div class="grid-container">
+                        <div class="media-box">
+                            <h4>Lokales Bild (JPG)</h4>
+                            <!-- Lokales Bild aus dem assets-Ordner -->
+                            <img src="assets/hobbys-banner.jpg" alt="Lokales Banner-Bild" style="width: 100%; height: auto; border-radius: 4px;">
+                            <p><small>Pfad: <code>assets/hobbys-banner.jpg</code></small></p>
+                        </div>
+                        
+                        <div class="media-box">
+                            <h4>Externes Bild (URL)</h4>
+                            <!-- Externes Bild von einem Online-Dienst -->
+                            <img src="https://picsum.photos/id/1018/400/250" alt="Externes Bild" style="width: 100%; height: auto; border-radius: 4px;">
+                            <p><small>Quelle: <code>picsum.photos</code></small></p>
+                        </div>
+                    </div>
+                </article>
+
+                <article>
+                    <h3>2. Audio & Video (Streaming)</h3>
+                    <p>Um keine lokalen Audio- und Videodateien im Projekt ablegen zu müssen, werden diese über externe Test-Links eingebunden:</p>
+                    
+                    <div class="grid-container">
+                        <div class="media-box">
+                            <h4>Audio-Stream (MP3)</h4>
+                            <audio controls>
+                                <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+                                Ihr Browser unterstützt das Audio-Element nicht.
+                            </audio>
+                        </div>
+                        
+                        <div class="media-box">
+                            <h4>Video-Stream (MP4)</h4>
+                            <video controls width="100%">
+                                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                                Ihr Browser unterstützt das Video-Element nicht.
+                            </video>
+                        </div>
+                    </div>
+                </article>
+
+                <article>
+                    <h3>3. YouTube & Google Maps (iFrames)</h3>
+                    
+                    <div class="grid-container">
+                        <div class="media-box">
+                            <h4>YouTube-Video</h4>
+                            <iframe height="200" src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                        </div>
+                        
+                        <div class="media-box">
+                            <h4>Google Maps Karte</h4>
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d174627.18561225888!2d7.519500054714154!3d47.55960074693893!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47900b7497ec100f%3A0x400ff8840134cd0!2sBasel!5e0!3m2!1sde!2sch!4v1718181600000!5m2!1sde!2sch" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </article>
+            </section>
+        </main>
+
+        <hr>
+
+        <footer> <!--Fussbereich der Seite-->
+            <p>2026 Erstellt von Benjamin</p>
+        </footer>
+
+    </body>
+</html>
