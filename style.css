@@ -4,6 +4,7 @@
     --bg-card: #333333;
     --text-color: #ffffff;
     --accent-color: #00bcd4;
+    --button-bg: #006a78;
     --border-color: #555555;
     --spacing-sm: 8px;
     --spacing-md: 15px;
@@ -25,16 +26,14 @@ header, article, section, aside {
     border-radius: 5px;
 }
 
-/* CSS Nesting (Verschachtelung) */
-nav {
-    ul {
-        list-style-type: none;
-        padding: 0;
-        display: flex;
-        gap: var(--spacing-md);
-        flex-wrap: wrap;
-        justify-content: center;
-    }
+/* Navigation */
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    gap: var(--spacing-md);
+    flex-wrap: wrap;
+    justify-content: center;
 }
 
 a {
@@ -42,9 +41,10 @@ a {
     text-decoration: none;
     
     /* Nesting für die Pseudo-Klasse */
-    &:hover {
-        text-decoration: underline;
-    }
+}
+
+a:hover {
+    text-decoration: underline;
 }
 
 /* Textausrichtung & Variable Einheiten (rem) */
@@ -71,7 +71,7 @@ input:not([type="radio"]), select, textarea {
 }
 
 button {
-    background-color: var(--accent-color);
+    background-color: var(--button-bg);
     color: white;
     padding: var(--spacing-sm) var(--spacing-md);
     border: none;
