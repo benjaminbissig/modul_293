@@ -26,6 +26,31 @@ header, article, section, aside {
     border-radius: 5px;
 }
 
+/* Kindselektor: spricht nur direkte article-Kinder von main an */
+main > article {
+    border-left: 3px solid var(--accent-color);
+}
+
+/* Attributselektor: spricht Links an, die auf .html enden */
+a[href$=".html"] {
+    font-weight: 600;
+}
+
+/* Pseudo-Element: gestaltet den ersten Buchstaben eines Absatzes */
+p::first-letter {
+    font-size: 1.1rem;
+}
+
+/* Pseudo-Klasse: gestaltet jede gerade Tabellenzeile */
+tr:nth-child(even) {
+    background-color: #2b2b2b;
+}
+
+/* Pseudo-Klasse: gestaltet jeweils das erste Listenelement */
+li:first-child {
+    color: var(--accent-color);
+}
+
 /* Navigation */
 nav ul {
     list-style-type: none;
